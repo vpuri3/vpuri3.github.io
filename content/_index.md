@@ -7,7 +7,7 @@ title = "Home"
     <img class="hero-photo" src="/assets/profile-headshot.jpg" alt="Vedant Puri profile photo">
     <div class="hero-copy">
       <h1>Vedant Puri</h1>
-      <p class="hero-subtitle">PhD Candidate, Carnegie Mellon University</p>
+      <p class="hero-subtitle">Scientific Machine Learning Engineer at NVIDIA</p>
       <p class="hero-tagline">Efficient Transformer Architectures | Scientific Machine Learning</p>
     </div>
   </div>
