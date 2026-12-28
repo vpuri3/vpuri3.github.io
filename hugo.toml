@@ -42,7 +42,7 @@ url = 'https://www.linkedin.com/in/vpuri3/'
 
 [[params.socialIcons]]
 name = 'email'
-url = 'mailto:vedantpuri@cmu.edu'
+url = 'mailto:vpuri@nvidia.com'
 
 [[menu.main]]
 identifier = 'featured'
